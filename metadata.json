@@ -1,0 +1,6 @@
+{
+  "name": "Cosmos Observatory",
+  "description": "Interactive multi-scale 3D Universe Explorer combining astronomical catalogs, the Solar System, Earth and Mars globes, spacecraft tracking, and relativistic Interstellar physics simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
